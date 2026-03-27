@@ -1,0 +1,7 @@
+interface:
+  display_name: "Go Echo Backend Platform"
+  short_description: "Build and evolve large Echo backends"
+  default_prompt: "Use $go-echo-backend-platform to scaffold or evolve a DDD Echo backend platform."
+
+policy:
+  allow_implicit_invocation: true
